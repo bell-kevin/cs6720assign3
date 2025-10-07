@@ -474,7 +474,7 @@ public class UrlValidator implements Serializable {
             if (!GenericValidator.isBlankOrNull(port)) {
                 try {
                     final int iPort = Integer.parseInt(port);
-                    if (iPort < 0 || iPort > MAX_UNSIGNED_16_BIT_INT) {
+                    if (iPort < 0 || iPort >= MAX_UNSIGNED_16_BIT_INT) {
                         return false;
                     }
                 } catch (final NumberFormatException nfe) {

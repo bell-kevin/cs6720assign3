@@ -1,9 +1,254 @@
-This repository intentionally omits binary artifacts from version control.
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< commons-validator:commons-validator >-----------------
+[INFO] Building Apache Commons Validator 1.10.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:3.5.0:enforce (enforce-maven-version) @ commons-validator ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] 
+[INFO] --- enforcer:3.5.0:enforce (enforce-java-version) @ commons-validator ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- apache-rat:0.16.1:check (rat-check) @ commons-validator ---
+[INFO] Rat check: Summary over all files. Unapproved: 0, unknown: 0, generated: 0, approved: 218 licenses.
+[INFO] 
+[INFO] --- artifact:3.6.0:check-buildplan (check-buildplan) @ commons-validator ---
+[INFO] No known issue in 21 plugins
+[INFO] 
+[INFO] --- build-helper:3.6.1:parse-version (parse-version) @ commons-validator ---
+[INFO] 
+[INFO] --- antrun:3.1.0:run (javadoc.resources) @ commons-validator ---
+[INFO] Executing tasks
+[INFO] Executed tasks
+[INFO] 
+[INFO] --- remote-resources:3.3.0:process (process-resource-bundles) @ commons-validator ---
+[INFO] Skipping remote resources execution.
+[INFO] 
+[INFO] --- buildnumber:3.2.1:create (default) @ commons-validator ---
+[INFO] Executing: /bin/sh -c cd '/workspace/cs6720assign3/commons-validator' && 'git' 'log' '-1' '--no-merges' '--format=format:%H %aI %aE %aN'
+[INFO] Working directory: /workspace/cs6720assign3/commons-validator
+[INFO] Storing buildNumber: null at timestamp: 1759876216619
+[INFO] Executing: /bin/sh -c cd '/workspace/cs6720assign3/commons-validator' && 'git' 'symbolic-ref' 'HEAD'
+[INFO] Working directory: /workspace/cs6720assign3/commons-validator
+[INFO] Storing scmBranch: work
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ commons-validator ---
+[INFO] Copying 2 resources from  to target/classes/META-INF
+[INFO] Copying 8 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ commons-validator ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- bundle:6.0.0:manifest (bundle-manifest) @ commons-validator ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/osgi/org.osgi.service.serviceloader/1.0.0/org.osgi.service.serviceloader-1.0.0.jar
+Progress (1): 12 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/osgi/org.osgi.service.serviceloader/1.0.0/org.osgi.service.serviceloader-1.0.0.jar (12 kB at 31 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.6/commons-io-2.6.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.20/commons-compress-1.20.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.2.7/plexus-archiver-4.2.7.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.2.0/plexus-io-3.2.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/iq80/snappy/snappy/0.4/snappy-0.4.jar
+Progress (1): 16/632 kBProgress (1): 33/632 kBProgress (1): 49/632 kBProgress (1): 61/632 kBProgress (1): 78/632 kBProgress (1): 86/632 kBProgress (1): 94/632 kBProgress (1): 102/632 kBProgress (1): 110/632 kBProgress (1): 127/632 kBProgress (1): 143/632 kBProgress (1): 151/632 kBProgress (2): 151/632 kB | 7.7/76 kBProgress (2): 151/632 kB | 16/76 kB Progress (2): 151/632 kB | 32/76 kBProgress (2): 151/632 kB | 49/76 kBProgress (2): 151/632 kB | 57/76 kBProgress (2): 151/632 kB | 73/76 kBProgress (2): 151/632 kB | 76 kB                                   Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-io/3.2.0/plexus-io-3.2.0.jar (76 kB at 511 kB/s)
+Progress (1): 168/632 kB                        Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-tree/3.0/maven-dependency-tree-3.0.jar
+Progress (2): 168/632 kB | 16/58 kBProgress (3): 168/632 kB | 16/58 kB | 7.7/215 kBProgress (3): 168/632 kB | 16/58 kB | 16/215 kB Progress (4): 168/632 kB | 16/58 kB | 16/215 kB | 16/195 kBProgress (4): 176/632 kB | 16/58 kB | 16/215 kB | 16/195 kBProgress (4): 184/632 kB | 16/58 kB | 16/215 kB | 16/195 kBProgress (4): 192/632 kB | 16/58 kB | 16/215 kB | 16/195 kBProgress (4): 200/632 kB | 16/58 kB | 16/215 kB | 16/195 kBProgress (4): 200/632 kB | 33/58 kB | 16/215 kB | 16/195 kBProgress (4): 200/632 kB | 33/58 kB | 16/215 kB | 33/195 kBProgress (4): 200/632 kB | 49/58 kB | 16/215 kB | 33/195 kBProgress (4): 200/632 kB | 49/58 kB | 32/215 kB | 33/195 kBProgress (4): 200/632 kB | 49/58 kB | 40/215 kB | 33/195 kBProgress (4): 200/632 kB | 49/58 kB | 57/215 kB | 33/195 kBProgress (4): 200/632 kB | 49/58 kB | 65/215 kB | 33/195 kBProgress (4): 217/632 kB | 49/58 kB | 65/215 kB | 33/195 kBProgress (4): 217/632 kB | 49/58 kB | 65/215 kB | 49/195 kBProgress (4): 225/632 kB | 49/58 kB | 65/215 kB | 49/195 kBProgress (4): 225/632 kB | 49/58 kB | 65/215 kB | 57/195 kBProgress (4): 241/632 kB | 49/58 kB | 65/215 kB | 57/195 kBProgress (4): 241/632 kB | 58 kB | 65/215 kB | 57/195 kB                                                           Downloaded from central: https://repo.maven.apache.org/maven2/org/iq80/snappy/snappy/0.4/snappy-0.4.jar (58 kB at 324 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-component-annotations/1.6/plexus-component-annotations-1.6.jar
+Progress (3): 241/632 kB | 73/215 kB | 57/195 kBProgress (3): 258/632 kB | 73/215 kB | 57/195 kBProgress (3): 258/632 kB | 73/215 kB | 65/195 kBProgress (3): 274/632 kB | 73/215 kB | 65/195 kBProgress (3): 274/632 kB | 90/215 kB | 65/195 kBProgress (3): 274/632 kB | 106/215 kB | 65/195 kBProgress (3): 274/632 kB | 114/215 kB | 65/195 kBProgress (3): 274/632 kB | 131/215 kB | 65/195 kBProgress (3): 282/632 kB | 131/215 kB | 65/195 kBProgress (3): 291/632 kB | 131/215 kB | 65/195 kBProgress (3): 291/632 kB | 131/215 kB | 81/195 kBProgress (3): 307/632 kB | 131/215 kB | 81/195 kBProgress (3): 307/632 kB | 131/215 kB | 90/195 kBProgress (3): 315/632 kB | 131/215 kB | 90/195 kBProgress (3): 315/632 kB | 139/215 kB | 90/195 kBProgress (3): 315/632 kB | 155/215 kB | 90/195 kBProgress (3): 315/632 kB | 171/215 kB | 90/195 kBProgress (3): 315/632 kB | 188/215 kB | 90/195 kBProgress (3): 315/632 kB | 204/215 kB | 90/195 kBProgress (4): 315/632 kB | 204/215 kB | 90/195 kB | 16/37 kBProgress (4): 315/632 kB | 215 kB | 90/195 kB | 16/37 kB    Progress (4): 315/632 kB | 215 kB | 90/195 kB | 33/37 kB                                                        Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.6/commons-io-2.6.jar (215 kB at 1.0 MB/s)
+Progress (3): 315/632 kB | 90/195 kB | 37 kBProgress (3): 331/632 kB | 90/195 kB | 37 kBProgress (3): 339/632 kB | 90/195 kB | 37 kBProgress (3): 347/632 kB | 90/195 kB | 37 kBProgress (3): 364/632 kB | 90/195 kB | 37 kBProgress (3): 372/632 kB | 90/195 kB | 37 kBProgress (3): 388/632 kB | 90/195 kB | 37 kB                                            Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.3.0/plexus-utils-3.3.0.jar
+Progress (3): 405/632 kB | 90/195 kB | 37 kBProgress (3): 405/632 kB | 106/195 kB | 37 kBProgress (3): 413/632 kB | 106/195 kB | 37 kBProgress (3): 413/632 kB | 114/195 kB | 37 kBProgress (3): 429/632 kB | 114/195 kB | 37 kBProgress (3): 446/632 kB | 114/195 kB | 37 kBProgress (3): 462/632 kB | 114/195 kB | 37 kBProgress (3): 470/632 kB | 114/195 kB | 37 kBProgress (3): 478/632 kB | 114/195 kB | 37 kBProgress (3): 495/632 kB | 114/195 kB | 37 kBProgress (3): 503/632 kB | 114/195 kB | 37 kBProgress (3): 503/632 kB | 122/195 kB | 37 kBProgress (3): 519/632 kB | 122/195 kB | 37 kBProgress (3): 536/632 kB | 122/195 kB | 37 kBProgress (3): 536/632 kB | 139/195 kB | 37 kB                                             Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-tree/3.0/maven-dependency-tree-3.0.jar (37 kB at 146 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.0/doxia-sink-api-1.0.jar
+Progress (3): 536/632 kB | 139/195 kB | 7.7/263 kBProgress (3): 536/632 kB | 139/195 kB | 8.2/263 kBProgress (3): 536/632 kB | 139/195 kB | 25/263 kB Progress (3): 536/632 kB | 139/195 kB | 41/263 kBProgress (3): 536/632 kB | 139/195 kB | 49/263 kBProgress (3): 552/632 kB | 139/195 kB | 49/263 kBProgress (3): 568/632 kB | 139/195 kB | 49/263 kBProgress (4): 568/632 kB | 139/195 kB | 49/263 kB | 4.3 kB                                                          Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-component-annotations/1.6/plexus-component-annotations-1.6.jar (4.3 kB at 17 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/1.0/doxia-site-renderer-1.0.jar
+Progress (3): 568/632 kB | 139/195 kB | 66/263 kBProgress (3): 568/632 kB | 139/195 kB | 74/263 kBProgress (3): 568/632 kB | 139/195 kB | 90/263 kBProgress (3): 568/632 kB | 139/195 kB | 98/263 kBProgress (3): 585/632 kB | 139/195 kB | 98/263 kBProgress (3): 585/632 kB | 155/195 kB | 98/263 kBProgress (3): 585/632 kB | 171/195 kB | 98/263 kBProgress (3): 601/632 kB | 171/195 kB | 98/263 kBProgress (3): 601/632 kB | 171/195 kB | 115/263 kBProgress (3): 601/632 kB | 171/195 kB | 123/263 kBProgress (3): 601/632 kB | 171/195 kB | 139/263 kBProgress (3): 601/632 kB | 171/195 kB | 146/263 kBProgress (3): 601/632 kB | 171/195 kB | 162/263 kBProgress (3): 601/632 kB | 171/195 kB | 178/263 kBProgress (3): 618/632 kB | 171/195 kB | 178/263 kBProgress (3): 632 kB | 171/195 kB | 178/263 kB    Progress (3): 632 kB | 171/195 kB | 186/263 kB                                              Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.20/commons-compress-1.20.jar (632 kB at 2.3 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/1.0/doxia-core-1.0.jar
+Progress (2): 171/195 kB | 203/263 kBProgress (2): 180/195 kB | 203/263 kBProgress (2): 180/195 kB | 211/263 kBProgress (2): 195 kB | 211/263 kB                                     Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-archiver/4.2.7/plexus-archiver-4.2.7.jar (195 kB at 709 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-i18n/1.0-beta-7/plexus-i18n-1.0-beta-7.jar
+Progress (1): 219/263 kBProgress (1): 236/263 kBProgress (1): 244/263 kBProgress (1): 260/263 kBProgress (1): 263 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.3.0/plexus-utils-3.3.0.jar (263 kB at 975 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-30/plexus-container-default-1.0-alpha-30.jar
+Progress (1): 7.7/47 kBProgress (1): 16/47 kB Progress (1): 25/47 kBProgress (1): 41/47 kBProgress (1): 47 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/1.0/doxia-site-renderer-1.0.jar (47 kB at 153 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/junit/junit/3.8.1/junit-3.8.1.jar
+Progress (1): 7.7/10 kBProgress (1): 10 kB                       Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.0/doxia-sink-api-1.0.jar (10 kB at 32 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-velocity/1.1.7/plexus-velocity-1.1.7.jar
+Progress (1): 7.7/55 kBProgress (1): 8.2/55 kBProgress (1): 25/55 kB Progress (1): 28/55 kBProgress (1): 45/55 kBProgress (1): 53/55 kBProgress (1): 55 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/1.0/doxia-core-1.0.jar (55 kB at 171 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/velocity/velocity/1.5/velocity-1.5.jar
+Progress (1): 7.7/11 kBProgress (1): 11 kB                       Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-i18n/1.0-beta-7/plexus-i18n-1.0-beta-7.jar (11 kB at 32 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-lang/commons-lang/2.1/commons-lang-2.1.jar
+Progress (1): 16/237 kBProgress (1): 33/237 kBProgress (1): 40/237 kBProgress (1): 57/237 kBProgress (1): 73/237 kBProgress (1): 90/237 kBProgress (1): 98/237 kBProgress (1): 114/237 kBProgress (1): 130/237 kBProgress (1): 147/237 kBProgress (1): 163/237 kBProgress (1): 171/237 kBProgress (1): 188/237 kBProgress (1): 196/237 kBProgress (1): 212/237 kBProgress (1): 227/237 kBProgress (1): 237 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.0-alpha-30/plexus-container-default-1.0-alpha-30.jar (237 kB at 688 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-decoration-model/1.0/doxia-decoration-model-1.0.jar
+Progress (1): 7.7/121 kBProgress (1): 16/121 kB Progress (1): 32/121 kBProgress (1): 37/121 kBProgress (1): 53/121 kBProgress (1): 69/121 kBProgress (1): 86/121 kBProgress (1): 102/121 kBProgress (1): 110/121 kBProgress (1): 121 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/junit/junit/3.8.1/junit-3.8.1.jar (121 kB at 327 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.2/commons-collections-3.2.jar
+Progress (1): 16/392 kBProgress (1): 33/392 kBProgress (1): 45/392 kBProgress (1): 61/392 kBProgress (1): 78/392 kBProgress (1): 94/392 kBProgress (1): 102/392 kBProgress (1): 118/392 kBProgress (1): 135/392 kBProgress (1): 151/392 kBProgress (1): 163/392 kBProgress (1): 180/392 kBProgress (1): 196/392 kBProgress (1): 212/392 kBProgress (1): 229/392 kBProgress (1): 229/392 kBProgress (1): 246/392 kBProgress (1): 254/392 kBProgress (2): 254/392 kB | 7.7 kBProgress (2): 262/392 kB | 7.7 kB                                 Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-velocity/1.1.7/plexus-velocity-1.1.7.jar (7.7 kB at 20 kB/s)
+Progress (1): 270/392 kB                        Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-apt/1.0/doxia-module-apt-1.0.jar
+Progress (1): 287/392 kBProgress (1): 303/392 kBProgress (1): 319/392 kBProgress (1): 328/392 kBProgress (1): 344/392 kBProgress (1): 360/392 kBProgress (1): 369/392 kBProgress (2): 369/392 kB | 16/49 kBProgress (2): 385/392 kB | 16/49 kBProgress (2): 385/392 kB | 32/49 kBProgress (2): 385/392 kB | 40/49 kBProgress (2): 392 kB | 40/49 kB    Progress (2): 392 kB | 49 kB                               Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/velocity/velocity/1.5/velocity-1.5.jar (392 kB at 998 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-fml/1.0/doxia-module-fml-1.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-decoration-model/1.0/doxia-decoration-model-1.0.jar (49 kB at 124 kB/s)
+Progress (1): 8.2/208 kB                        Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xdoc/1.0/doxia-module-xdoc-1.0.jar
+Progress (1): 25/208 kBProgress (1): 33/208 kBProgress (1): 49/208 kBProgress (1): 57/208 kBProgress (1): 74/208 kBProgress (1): 90/208 kBProgress (1): 98/208 kBProgress (1): 115/208 kBProgress (1): 131/208 kBProgress (1): 147/208 kBProgress (1): 164/208 kBProgress (1): 180/208 kBProgress (1): 188/208 kBProgress (1): 205/208 kBProgress (1): 208 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/commons-lang/commons-lang/2.1/commons-lang-2.1.jar (208 kB at 512 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml/1.0/doxia-module-xhtml-1.0.jar
+Progress (1): 7.7/47 kBProgress (1): 16/47 kB Progress (2): 16/47 kB | 16/571 kBProgress (2): 16/47 kB | 32/571 kBProgress (2): 16/47 kB | 40/571 kBProgress (2): 32/47 kB | 40/571 kBProgress (2): 32/47 kB | 57/571 kBProgress (2): 47 kB | 57/571 kB   Progress (2): 47 kB | 73/571 kBProgress (2): 47 kB | 90/571 kB                               Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-apt/1.0/doxia-module-apt-1.0.jar (47 kB at 105 kB/s)
+Progress (1): 98/571 kBProgress (1): 114/571 kBProgress (1): 130/571 kBProgress (1): 139/571 kBProgress (1): 155/571 kBProgress (1): 163/571 kBProgress (1): 180/571 kBProgress (2): 180/571 kB | 7.7/19 kBProgress (2): 180/571 kB | 8.2/19 kBProgress (2): 180/571 kB | 19 kB                                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-fml/1.0/doxia-module-fml-1.0.jar (19 kB at 41 kB/s)
+Progress (1): 196/571 kBProgress (1): 204/571 kBProgress (2): 204/571 kB | 7.7/28 kBProgress (2): 204/571 kB | 8.2/28 kBProgress (2): 221/571 kB | 8.2/28 kBProgress (2): 221/571 kB | 25/28 kB Progress (2): 229/571 kB | 25/28 kBProgress (2): 229/571 kB | 28 kB   Progress (2): 245/571 kB | 28 kB                                Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xdoc/1.0/doxia-module-xdoc-1.0.jar (28 kB at 61 kB/s)
+Progress (1): 262/571 kBProgress (1): 270/571 kBProgress (1): 286/571 kBProgress (1): 294/571 kBProgress (1): 311/571 kBProgress (1): 327/571 kBProgress (1): 335/571 kBProgress (1): 352/571 kBProgress (1): 368/571 kBProgress (1): 384/571 kBProgress (1): 401/571 kBProgress (1): 417/571 kBProgress (1): 425/571 kBProgress (1): 442/571 kBProgress (1): 458/571 kBProgress (1): 475/571 kBProgress (1): 478/571 kBProgress (1): 487/571 kBProgress (1): 503/571 kBProgress (1): 519/571 kBProgress (1): 536/571 kBProgress (1): 544/571 kBProgress (1): 552/571 kBProgress (1): 568/571 kBProgress (1): 571 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/commons-collections/commons-collections/3.2/commons-collections-3.2.jar (571 kB at 1.2 MB/s)
+Progress (1): 7.7/22 kBProgress (1): 16/22 kB Progress (1): 22 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml/1.0/doxia-module-xhtml-1.0.jar (22 kB at 43 kB/s)
+[INFO] Writing manifest: /workspace/cs6720assign3/commons-validator/target/osgi/MANIFEST.MF
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ commons-validator ---
+[INFO] Copying 20 resources from src/test/resources to target/test-classes
+[INFO] Copying 2 resources from  to target/test-classes/META-INF
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ commons-validator ---
+[INFO] Recompiling the module because of added or removed source files.
+[INFO] Compiling 88 source files with javac [debug release 8] to target/test-classes
+[WARNING] source value 8 is obsolete and will be removed in a future release
+[WARNING] target value 8 is obsolete and will be removed in a future release
+[WARNING] To suppress warnings about obsolete options, use -Xlint:-options.
+[INFO] /workspace/cs6720assign3/commons-validator/src/test/java/org/apache/commons/validator/ValidatorTest.java: Some input files use or override a deprecated API.
+[INFO] /workspace/cs6720assign3/commons-validator/src/test/java/org/apache/commons/validator/ValidatorTest.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- jacoco:0.8.13:prepare-agent (prepare-agent) @ commons-validator ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0.24/plexus-utils-3.0.24.pom
+Progress (1): 810 BProgress (1): 2.4 kBProgress (1): 4.1 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0.24/plexus-utils-3.0.24.pom (4.1 kB at 69 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/3.1.0/file-management-3.1.0.pom
+Progress (1): 793 BProgress (1): 2.2 kBProgress (1): 4.4 kBProgress (1): 4.5 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/3.1.0/file-management-3.1.0.pom (4.5 kB at 54 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/36/maven-shared-components-36.pom
+Progress (1): 781 BProgress (1): 2.3 kBProgress (1): 4.5 kBProgress (1): 4.9 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/36/maven-shared-components-36.pom (4.9 kB at 72 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13.pom
+Progress (1): 870 BProgress (1): 3.5 kBProgress (1): 3.5 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13.pom (3.5 kB at 29 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.core/0.8.13/org.jacoco.core-0.8.13.pom
+Progress (1): 899 BProgress (1): 2.1 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.core/0.8.13/org.jacoco.core-0.8.13.pom (2.1 kB at 26 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.8/asm-9.8.pom
+Progress (1): 1.3 kBProgress (1): 2.4 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.8/asm-9.8.pom (2.4 kB at 28 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.pom
+Progress (1): 1.1 kBProgress (1): 2.8 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.pom (2.8 kB at 46 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.pom
+Progress (1): 1.1 kBProgress (1): 2.6 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.pom (2.6 kB at 28 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.report/0.8.13/org.jacoco.report-0.8.13.pom
+Progress (1): 896 BProgress (1): 1.9 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.report/0.8.13/org.jacoco.report-0.8.13.pom (1.9 kB at 29 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0.24/plexus-utils-3.0.24.jar
+Progress (1): 16/247 kBProgress (1): 33/247 kBProgress (1): 49/247 kBProgress (1): 66/247 kBProgress (1): 82/247 kBProgress (1): 86/247 kBProgress (1): 102/247 kBProgress (1): 118/247 kBProgress (1): 135/247 kBProgress (1): 151/247 kBProgress (1): 168/247 kBProgress (1): 184/247 kBProgress (1): 200/247 kBProgress (1): 217/247 kBProgress (1): 233/247 kBProgress (1): 247 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0.24/plexus-utils-3.0.24.jar (247 kB at 3.6 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/3.1.0/file-management-3.1.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13-runtime.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.core/0.8.13/org.jacoco.core-0.8.13.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.8/asm-9.8.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar
+Progress (1): 16/73 kBProgress (1): 33/73 kBProgress (1): 49/73 kBProgress (1): 64/73 kBProgress (1): 72/73 kBProgress (1): 73 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar (73 kB at 1.3 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar
+Progress (1): 3.8/126 kBProgress (1): 20/126 kB Progress (1): 37/126 kBProgress (1): 53/126 kBProgress (1): 61/126 kBProgress (1): 78/126 kBProgress (1): 86/126 kBProgress (2): 86/126 kB | 16/303 kBProgress (2): 94/126 kB | 16/303 kBProgress (2): 94/126 kB | 33/303 kBProgress (2): 94/126 kB | 49/303 kBProgress (2): 94/126 kB | 66/303 kBProgress (3): 94/126 kB | 66/303 kB | 3.8/36 kBProgress (3): 94/126 kB | 82/303 kB | 3.8/36 kBProgress (3): 110/126 kB | 82/303 kB | 3.8/36 kBProgress (3): 110/126 kB | 96/303 kB | 3.8/36 kBProgress (3): 126 kB | 96/303 kB | 3.8/36 kB    Progress (3): 126 kB | 113/303 kB | 3.8/36 kB                                             Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.8/asm-9.8.jar (126 kB at 1.7 MB/s)
+Progress (2): 113/303 kB | 12/36 kBProgress (2): 129/303 kB | 12/36 kBProgress (2): 129/303 kB | 28/36 kBProgress (2): 145/303 kB | 28/36 kBProgress (2): 145/303 kB | 36 kB                                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/file-management/3.1.0/file-management-3.1.0.jar (36 kB at 454 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.report/0.8.13/org.jacoco.report-0.8.13.jar
+Progress (1): 162/303 kBProgress (1): 178/303 kBProgress (1): 195/303 kBProgress (1): 211/303 kBProgress (1): 227/303 kBProgress (1): 236/303 kBProgress (1): 252/303 kBProgress (1): 268/303 kBProgress (1): 285/303 kBProgress (1): 301/303 kBProgress (1): 303 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13-runtime.jar (303 kB at 3.2 MB/s)
+Progress (1): 7.7/52 kBProgress (1): 16/52 kB Progress (1): 32/52 kBProgress (1): 49/52 kBProgress (1): 52 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar (52 kB at 499 kB/s)
+Progress (1): 7.7/223 kBProgress (1): 16/223 kB Progress (1): 32/223 kBProgress (1): 49/223 kBProgress (1): 65/223 kBProgress (1): 81/223 kBProgress (1): 90/223 kBProgress (1): 106/223 kBProgress (1): 122/223 kBProgress (1): 139/223 kBProgress (1): 155/223 kBProgress (1): 171/223 kBProgress (1): 188/223 kBProgress (1): 204/223 kBProgress (1): 212/223 kBProgress (1): 223 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.core/0.8.13/org.jacoco.core-0.8.13.jar (223 kB at 1.7 MB/s)
+Progress (1): 7.7/131 kBProgress (1): 16/131 kB Progress (1): 32/131 kBProgress (1): 49/131 kBProgress (1): 65/131 kBProgress (1): 73/131 kBProgress (1): 90/131 kBProgress (1): 106/131 kBProgress (1): 122/131 kBProgress (1): 131 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.report/0.8.13/org.jacoco.report-0.8.13.jar (131 kB at 851 kB/s)
+[INFO] argLine set to -javaagent:/root/.m2/repository/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13-runtime.jar=destfile=/workspace/cs6720assign3/commons-validator/target/jacoco.exec -XX:+EnableDynamicAgentLoading
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ commons-validator ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.5.3/surefire-api-3.5.3.pom
+Progress (1): 833 BProgress (1): 2.9 kBProgress (1): 3.7 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.5.3/surefire-api-3.5.3.pom (3.7 kB at 69 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.5.3/surefire-logger-api-3.5.3.pom
+Progress (1): 822 BProgress (1): 2.5 kBProgress (1): 3.5 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.5.3/surefire-logger-api-3.5.3.pom (3.5 kB at 61 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.5.3/surefire-shared-utils-3.5.3.pom
+Progress (1): 1.1 kBProgress (1): 4.0 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.5.3/surefire-shared-utils-3.5.3.pom (4.0 kB at 62 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.5.3/surefire-extensions-api-3.5.3.pom
+Progress (1): 833 BProgress (1): 3.1 kBProgress (1): 3.6 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.5.3/surefire-extensions-api-3.5.3.pom (3.6 kB at 58 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.5.3/maven-surefire-common-3.5.3.pom
+Progress (1): 822 BProgress (1): 4.1 kBProgress (1): 7.3 kBProgress (1): 7.8 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.5.3/maven-surefire-common-3.5.3.pom (7.8 kB at 96 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.5.3/surefire-booter-3.5.3.pom
+Progress (1): 830 BProgress (1): 3.5 kBProgress (1): 5.0 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.5.3/surefire-booter-3.5.3.pom (5.0 kB at 86 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.5.3/surefire-extensions-spi-3.5.3.pom
+Progress (1): 871 BProgress (1): 1.7 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.5.3/surefire-extensions-spi-3.5.3.pom (1.7 kB at 25 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.5.3/surefire-api-3.5.3.jar
+Progress (1): 7.7/172 kBProgress (1): 16/172 kB Progress (1): 32/172 kBProgress (1): 49/172 kBProgress (1): 65/172 kBProgress (1): 81/172 kBProgress (1): 86/172 kBProgress (1): 102/172 kBProgress (1): 118/172 kBProgress (1): 135/172 kBProgress (1): 151/172 kBProgress (1): 168/172 kBProgress (1): 172 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-api/3.5.3/surefire-api-3.5.3.jar (172 kB at 2.5 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.5.3/surefire-logger-api-3.5.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.5.3/surefire-shared-utils-3.5.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.5.3/surefire-extensions-api-3.5.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.5.3/maven-surefire-common-3.5.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.5.3/surefire-booter-3.5.3.jar
+Progress (1): 16/26 kBProgress (1): 26 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-api/3.5.3/surefire-extensions-api-3.5.3.jar (26 kB at 455 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.5.3/surefire-extensions-spi-3.5.3.jar
+Progress (1): 16/312 kBProgress (1): 33/312 kBProgress (1): 37/312 kBProgress (1): 53/312 kBProgress (1): 69/312 kBProgress (1): 86/312 kBProgress (1): 102/312 kBProgress (1): 118/312 kBProgress (1): 135/312 kBProgress (1): 143/312 kBProgress (1): 159/312 kBProgress (1): 168/312 kBProgress (1): 184/312 kBProgress (1): 200/312 kBProgress (1): 212/312 kBProgress (1): 228/312 kBProgress (1): 245/312 kBProgress (1): 253/312 kBProgress (1): 269/312 kBProgress (2): 269/312 kB | 0/2.9 MBProgress (2): 269/312 kB | 0/2.9 MBProgress (2): 278/312 kB | 0/2.9 MBProgress (2): 278/312 kB | 0/2.9 MBProgress (2): 294/312 kB | 0/2.9 MBProgress (2): 294/312 kB | 0/2.9 MBProgress (2): 310/312 kB | 0/2.9 MBProgress (2): 312 kB | 0/2.9 MB    Progress (3): 312 kB | 0/2.9 MB | 7.7/14 kBProgress (3): 312 kB | 0/2.9 MB | 14 kB                                           Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-logger-api/3.5.3/surefire-logger-api-3.5.3.jar (14 kB at 156 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/maven-surefire-common/3.5.3/maven-surefire-common-3.5.3.jar (312 kB at 3.8 MB/s)
+Progress (1): 0.1/2.9 MBProgress (1): 0.1/2.9 MBProgress (1): 0.1/2.9 MBProgress (1): 0.1/2.9 MBProgress (1): 0.1/2.9 MBProgress (1): 0.1/2.9 MBProgress (1): 0.1/2.9 MBProgress (1): 0.2/2.9 MBProgress (1): 0.2/2.9 MBProgress (1): 0.2/2.9 MBProgress (1): 0.2/2.9 MBProgress (1): 0.2/2.9 MBProgress (1): 0.2/2.9 MBProgress (1): 0.2/2.9 MBProgress (1): 0.2/2.9 MBProgress (2): 0.2/2.9 MB | 7.7/118 kBProgress (2): 0.2/2.9 MB | 16/118 kB Progress (2): 0.2/2.9 MB | 32/118 kBProgress (3): 0.2/2.9 MB | 32/118 kB | 7.7/8.2 kBProgress (3): 0.2/2.9 MB | 32/118 kB | 8.2 kB    Progress (3): 0.2/2.9 MB | 49/118 kB | 8.2 kB                                             Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-extensions-spi/3.5.3/surefire-extensions-spi-3.5.3.jar (8.2 kB at 86 kB/s)
+Progress (2): 0.2/2.9 MB | 65/118 kBProgress (2): 0.2/2.9 MB | 81/118 kBProgress (2): 0.2/2.9 MB | 94/118 kBProgress (2): 0.3/2.9 MB | 94/118 kBProgress (2): 0.3/2.9 MB | 110/118 kBProgress (2): 0.3/2.9 MB | 110/118 kBProgress (2): 0.3/2.9 MB | 110/118 kBProgress (2): 0.3/2.9 MB | 118 kB    Progress (2): 0.3/2.9 MB | 118 kBProgress (2): 0.3/2.9 MB | 118 kB                                 Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-booter/3.5.3/surefire-booter-3.5.3.jar (118 kB at 1.1 MB/s)
+Progress (1): 0.3/2.9 MBProgress (1): 0.3/2.9 MBProgress (1): 0.4/2.9 MBProgress (1): 0.4/2.9 MBProgress (1): 0.4/2.9 MBProgress (1): 0.4/2.9 MBProgress (1): 0.4/2.9 MBProgress (1): 0.4/2.9 MBProgress (1): 0.4/2.9 MBProgress (1): 0.4/2.9 MBProgress (1): 0.5/2.9 MBProgress (1): 0.5/2.9 MBProgress (1): 0.5/2.9 MBProgress (1): 0.5/2.9 MBProgress (1): 0.5/2.9 MBProgress (1): 0.5/2.9 MBProgress (1): 0.5/2.9 MBProgress (1): 0.6/2.9 MBProgress (1): 0.6/2.9 MBProgress (1): 0.6/2.9 MBProgress (1): 0.6/2.9 MBProgress (1): 0.6/2.9 MBProgress (1): 0.6/2.9 MBProgress (1): 0.6/2.9 MBProgress (1): 0.6/2.9 MBProgress (1): 0.6/2.9 MBProgress (1): 0.7/2.9 MBProgress (1): 0.7/2.9 MBProgress (1): 0.7/2.9 MBProgress (1): 0.7/2.9 MBProgress (1): 0.7/2.9 MBProgress (1): 0.7/2.9 MBProgress (1): 0.8/2.9 MBProgress (1): 0.8/2.9 MBProgress (1): 0.8/2.9 MBProgress (1): 0.8/2.9 MBProgress (1): 0.8/2.9 MBProgress (1): 0.8/2.9 MBProgress (1): 0.8/2.9 MBProgress (1): 0.9/2.9 MBProgress (1): 0.9/2.9 MBProgress (1): 0.9/2.9 MBProgress (1): 0.9/2.9 MBProgress (1): 0.9/2.9 MBProgress (1): 0.9/2.9 MBProgress (1): 0.9/2.9 MBProgress (1): 1.0/2.9 MBProgress (1): 1.0/2.9 MBProgress (1): 1.0/2.9 MBProgress (1): 1.0/2.9 MBProgress (1): 1.0/2.9 MBProgress (1): 1.0/2.9 MBProgress (1): 1.1/2.9 MBProgress (1): 1.1/2.9 MBProgress (1): 1.1/2.9 MBProgress (1): 1.1/2.9 MBProgress (1): 1.1/2.9 MBProgress (1): 1.1/2.9 MBProgress (1): 1.1/2.9 MBProgress (1): 1.2/2.9 MBProgress (1): 1.2/2.9 MBProgress (1): 1.2/2.9 MBProgress (1): 1.2/2.9 MBProgress (1): 1.2/2.9 MBProgress (1): 1.2/2.9 MBProgress (1): 1.2/2.9 MBProgress (1): 1.3/2.9 MBProgress (1): 1.3/2.9 MBProgress (1): 1.3/2.9 MBProgress (1): 1.3/2.9 MBProgress (1): 1.3/2.9 MBProgress (1): 1.3/2.9 MBProgress (1): 1.3/2.9 MBProgress (1): 1.4/2.9 MBProgress (1): 1.4/2.9 MBProgress (1): 1.4/2.9 MBProgress (1): 1.4/2.9 MBProgress (1): 1.4/2.9 MBProgress (1): 1.4/2.9 MBProgress (1): 1.4/2.9 MBProgress (1): 1.5/2.9 MBProgress (1): 1.5/2.9 MBProgress (1): 1.5/2.9 MBProgress (1): 1.5/2.9 MBProgress (1): 1.5/2.9 MBProgress (1): 1.5/2.9 MBProgress (1): 1.5/2.9 MBProgress (1): 1.6/2.9 MBProgress (1): 1.6/2.9 MBProgress (1): 1.6/2.9 MBProgress (1): 1.6/2.9 MBProgress (1): 1.6/2.9 MBProgress (1): 1.6/2.9 MBProgress (1): 1.7/2.9 MBProgress (1): 1.7/2.9 MBProgress (1): 1.7/2.9 MBProgress (1): 1.7/2.9 MBProgress (1): 1.7/2.9 MBProgress (1): 1.7/2.9 MBProgress (1): 1.7/2.9 MBProgress (1): 1.7/2.9 MBProgress (1): 1.8/2.9 MBProgress (1): 1.8/2.9 MBProgress (1): 1.8/2.9 MBProgress (1): 1.8/2.9 MBProgress (1): 1.8/2.9 MBProgress (1): 1.8/2.9 MBProgress (1): 1.8/2.9 MBProgress (1): 1.9/2.9 MBProgress (1): 1.9/2.9 MBProgress (1): 1.9/2.9 MBProgress (1): 1.9/2.9 MBProgress (1): 1.9/2.9 MBProgress (1): 1.9/2.9 MBProgress (1): 1.9/2.9 MBProgress (1): 2.0/2.9 MBProgress (1): 2.0/2.9 MBProgress (1): 2.0/2.9 MBProgress (1): 2.0/2.9 MBProgress (1): 2.0/2.9 MBProgress (1): 2.0/2.9 MBProgress (1): 2.0/2.9 MBProgress (1): 2.1/2.9 MBProgress (1): 2.1/2.9 MBProgress (1): 2.1/2.9 MBProgress (1): 2.1/2.9 MBProgress (1): 2.1/2.9 MBProgress (1): 2.1/2.9 MBProgress (1): 2.2/2.9 MBProgress (1): 2.2/2.9 MBProgress (1): 2.2/2.9 MBProgress (1): 2.2/2.9 MBProgress (1): 2.2/2.9 MBProgress (1): 2.2/2.9 MBProgress (1): 2.2/2.9 MBProgress (1): 2.3/2.9 MBProgress (1): 2.3/2.9 MBProgress (1): 2.3/2.9 MBProgress (1): 2.3/2.9 MBProgress (1): 2.3/2.9 MBProgress (1): 2.3/2.9 MBProgress (1): 2.3/2.9 MBProgress (1): 2.3/2.9 MBProgress (1): 2.4/2.9 MBProgress (1): 2.4/2.9 MBProgress (1): 2.4/2.9 MBProgress (1): 2.4/2.9 MBProgress (1): 2.4/2.9 MBProgress (1): 2.4/2.9 MBProgress (1): 2.4/2.9 MBProgress (1): 2.4/2.9 MBProgress (1): 2.5/2.9 MBProgress (1): 2.5/2.9 MBProgress (1): 2.5/2.9 MBProgress (1): 2.5/2.9 MBProgress (1): 2.5/2.9 MBProgress (1): 2.5/2.9 MBProgress (1): 2.5/2.9 MBProgress (1): 2.6/2.9 MBProgress (1): 2.6/2.9 MBProgress (1): 2.6/2.9 MBProgress (1): 2.6/2.9 MBProgress (1): 2.6/2.9 MBProgress (1): 2.6/2.9 MBProgress (1): 2.6/2.9 MBProgress (1): 2.7/2.9 MBProgress (1): 2.7/2.9 MBProgress (1): 2.7/2.9 MBProgress (1): 2.7/2.9 MBProgress (1): 2.7/2.9 MBProgress (1): 2.7/2.9 MBProgress (1): 2.7/2.9 MBProgress (1): 2.8/2.9 MBProgress (1): 2.8/2.9 MBProgress (1): 2.8/2.9 MBProgress (1): 2.8/2.9 MBProgress (1): 2.8/2.9 MBProgress (1): 2.8/2.9 MBProgress (1): 2.9 MB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.5.3/surefire-shared-utils-3.5.3.jar (2.9 MB at 11 MB/s)
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.3/surefire-junit-platform-3.5.3.pom
+Progress (1): 833 BProgress (1): 3.9 kBProgress (1): 5.2 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.3/surefire-junit-platform-3.5.3.pom (5.2 kB at 22 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.5.3/surefire-providers-3.5.3.pom
+Progress (1): 833 BProgress (1): 2.5 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.5.3/surefire-providers-3.5.3.pom (2.5 kB at 35 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.3/common-java5-3.5.3.pom
+Progress (1): 839 BProgress (1): 2.8 kBProgress (1): 3.1 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.3/common-java5-3.5.3.pom (3.1 kB at 38 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.1/junit-platform-engine-1.12.1.pom
+Progress (1): 960 BProgress (1): 3.2 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.1/junit-platform-engine-1.12.1.pom (3.2 kB at 36 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.1/junit-platform-commons-1.12.1.pom
+Progress (1): 973 BProgress (1): 2.8 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.1/junit-platform-commons-1.12.1.pom (2.8 kB at 30 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.1/junit-platform-launcher-1.12.1.pom
+Progress (1): 977 BProgress (1): 3.0 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.1/junit-platform-launcher-1.12.1.pom (3.0 kB at 37 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.3/surefire-junit-platform-3.5.3.jar
+Progress (1): 7.7/27 kBProgress (1): 16/27 kB Progress (1): 27 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.3/surefire-junit-platform-3.5.3.jar (27 kB at 440 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.3/common-java5-3.5.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.1/junit-platform-engine-1.12.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.1/junit-platform-commons-1.12.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.1/junit-platform-launcher-1.12.1.jar
+Progress (1): 16/152 kBProgress (1): 33/152 kBProgress (1): 49/152 kBProgress (1): 61/152 kBProgress (2): 61/152 kB | 7.7/18 kBProgress (2): 61/152 kB | 16/18 kB Progress (2): 61/152 kB | 18 kB   Progress (2): 78/152 kB | 18 kBProgress (2): 94/152 kB | 18 kB                               Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.3/common-java5-3.5.3.jar (18 kB at 303 kB/s)
+Progress (1): 110/152 kBProgress (1): 118/152 kBProgress (1): 135/152 kBProgress (1): 151/152 kBProgress (1): 152 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.1/junit-platform-commons-1.12.1.jar (152 kB at 2.4 MB/s)
+Progress (1): 7.7/256 kBProgress (1): 16/256 kB Progress (1): 28/256 kBProgress (1): 45/256 kBProgress (1): 61/256 kBProgress (1): 78/256 kBProgress (2): 78/256 kB | 7.7/208 kBProgress (2): 78/256 kB | 16/208 kB Progress (2): 78/256 kB | 32/208 kBProgress (2): 78/256 kB | 49/208 kBProgress (2): 78/256 kB | 65/208 kBProgress (2): 78/256 kB | 81/208 kBProgress (2): 78/256 kB | 94/208 kBProgress (2): 78/256 kB | 110/208 kBProgress (2): 86/256 kB | 110/208 kBProgress (2): 102/256 kB | 110/208 kBProgress (2): 118/256 kB | 110/208 kBProgress (2): 127/256 kB | 110/208 kBProgress (2): 143/256 kB | 110/208 kBProgress (2): 151/256 kB | 110/208 kBProgress (2): 168/256 kB | 110/208 kBProgress (2): 184/256 kB | 110/208 kBProgress (2): 200/256 kB | 110/208 kBProgress (2): 204/256 kB | 110/208 kBProgress (2): 220/256 kB | 110/208 kBProgress (2): 237/256 kB | 110/208 kBProgress (2): 253/256 kB | 110/208 kBProgress (2): 256 kB | 110/208 kB                                     Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.1/junit-platform-engine-1.12.1.jar (256 kB at 3.0 MB/s)
+Progress (1): 127/208 kBProgress (1): 143/208 kBProgress (1): 159/208 kBProgress (1): 176/208 kBProgress (1): 192/208 kBProgress (1): 208 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.1/junit-platform-launcher-1.12.1.jar (208 kB at 2.4 MB/s)
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.validator.routines.UrlValidatorTest
+[ERROR] Tests run: 33, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.598 s <<< FAILURE! -- in org.apache.commons.validator.routines.UrlValidatorTest
+[ERROR] org.apache.commons.validator.routines.UrlValidatorTest.testIsValid -- Time elapsed: 0.055 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: http://www.google.com:65535/test1?action=view ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1156)
+	at org.apache.commons.validator.routines.UrlValidatorTest.testIsValid(UrlValidatorTest.java:196)
+	at org.apache.commons.validator.routines.UrlValidatorTest.testIsValid(UrlValidatorTest.java:164)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 
-To reproduce the failing UrlValidator test run that was previously captured as a
-screenshot, execute the following command from the repository root:
+[ERROR] org.apache.commons.validator.routines.UrlValidatorTest.testValidator411 -- Time elapsed: 0.005 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:31)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:183)
+	at org.apache.commons.validator.routines.UrlValidatorTest.testValidator411(UrlValidatorTest.java:571)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 
-    mvn -pl commons-validator -Dtest=org.apache.commons.validator.routines.UrlValidatorTest test
-
-The build will fail because the injected bug incorrectly rejects the boundary
-port value 65535.
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   UrlValidatorTest.testIsValid:164->testIsValid:196 http://www.google.com:65535/test1?action=view ==> expected: <true> but was: <false>
+[ERROR]   UrlValidatorTest.testValidator411:571 expected: <true> but was: <false>
+[INFO] 
+[ERROR] Tests run: 33, Failures: 2, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  17.798 s
+[INFO] Finished at: 2025-10-07T22:30:28Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.3:test (default-test) on project commons-validator: There are test failures.
+[ERROR] 
+[ERROR] See /workspace/cs6720assign3/commons-validator/target/surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

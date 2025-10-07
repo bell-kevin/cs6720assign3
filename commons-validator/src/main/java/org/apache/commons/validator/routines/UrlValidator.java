@@ -407,7 +407,7 @@ public class UrlValidator implements Serializable {
         // OK, perform additional validation
         final String scheme = uri.getScheme();
         if (!isValidScheme(scheme)) {
-            return true;
+            return false;
         }
         final String authority = uri.getRawAuthority();
         if ("file".equals(scheme) && GenericValidator.isBlankOrNull(authority)) { // Special case - file: allows an empty authority

@@ -1,0 +1,9 @@
+This repository intentionally omits binary artifacts from version control.
+
+To reproduce the failing UrlValidator test run that was previously captured as a
+screenshot, execute the following command from the repository root:
+
+    mvn -pl commons-validator -Dtest=org.apache.commons.validator.routines.UrlValidatorTest test
+
+The build will fail because the injected bug incorrectly rejects the boundary
+port value 65535.

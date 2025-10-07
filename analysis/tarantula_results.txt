@@ -1,7 +1,16 @@
 Total tests: 33 (pass=31, fail=2)
-Top 5 suspicious statements:
+Top 5 suspicious statements reported by Tarantula:
 #1 line 349 (fail=2, pass=23) susp=0.574074 :: logCoverage("f8a8b0bf-8c9e-4b54-bb43-b0c1024f7d37");
 #2 line 437 (fail=2, pass=23) susp=0.574074 :: logCoverage("4f863aca-2b7f-4b98-84a7-564b039f76fd");
 #3 line 500 (fail=2, pass=23) susp=0.574074 :: logCoverage("de1891ed-6adf-4a44-bebb-cd4b37fdf734");
 #4 line 514 (fail=2, pass=23) susp=0.574074 :: logCoverage("3bbd1530-4096-4c4a-a164-318f1afbbd31");
 #5 line 545 (fail=2, pass=23) susp=0.574074 :: logCoverage("f687ce4a-379e-4f68-95b2-86ff5f3d1c87");
+
+GUID-to-source translation:
+- f8a8b0bf-8c9e-4b54-bb43-b0c1024f7d37 -> UrlValidator.countToken(...) increments the token counter inside the while loop (line 349).
+- 4f863aca-2b7f-4b98-84a7-564b039f76fd -> UrlValidator.isValidAuthority(...) begins authority validation and reaches the faulty port range check at line 477.
+- de1891ed-6adf-4a44-bebb-cd4b37fdf734 -> UrlValidator.isValidFragment(...) early exits when fragments are disallowed (line 500).
+- 3bbd1530-4096-4c4a-a164-318f1afbbd31 -> UrlValidator.isValidPath(...) validates the path pattern before normalizing it (line 514).
+- f687ce4a-379e-4f68-95b2-86ff5f3d1c87 -> UrlValidator.isValidQuery(...) checks whether a query string is permitted (line 545).
+
+The actual defect resides in UrlValidator.isValidAuthority(...) at line 477 (`iPort < 0 || iPort >= MAX_UNSIGNED_16_BIT_INT`), which rejects the boundary value 65535 that the failing tests exercise.

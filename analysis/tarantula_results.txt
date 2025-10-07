@@ -1,0 +1,7 @@
+Total tests: 33 (pass=31, fail=2)
+Top 5 suspicious statements:
+#1 line 349 (fail=2, pass=23) susp=0.574074 :: logCoverage("f8a8b0bf-8c9e-4b54-bb43-b0c1024f7d37");
+#2 line 437 (fail=2, pass=23) susp=0.574074 :: logCoverage("4f863aca-2b7f-4b98-84a7-564b039f76fd");
+#3 line 500 (fail=2, pass=23) susp=0.574074 :: logCoverage("de1891ed-6adf-4a44-bebb-cd4b37fdf734");
+#4 line 514 (fail=2, pass=23) susp=0.574074 :: logCoverage("3bbd1530-4096-4c4a-a164-318f1afbbd31");
+#5 line 545 (fail=2, pass=23) susp=0.574074 :: logCoverage("f687ce4a-379e-4f68-95b2-86ff5f3d1c87");

@@ -1,75 +1,41 @@
 <a name="readme-top"></a>
 
-# 
+# Fault Localization - Tarantula (Implementation)
 
-Assignment - Code Coverage and Mutation
-Due: Wed Sep 24, 2025 11:59pmDue: Wed Sep 24, 2025 11:59pm
-Ungraded, 100 Possible Points100 Points Possible
-Attempt
-In Progress
-NEXT UP: Submit Assignment
-Unlimited Attempts Allowed
-Available: Aug 26, 2025 12:00am until Sep 26, 2025 11:59pmAvailable: Aug 26, 2025 12:00am until Sep 26, 2025 11:59pm
+Inject a bug in UrlValidator.java such that at least one test fail in UrlTest.java (Or UrlValidatorTest.java). Create the bug in a single statement (or line) of the program.  Don't create an obvious bug that will make all tests fail. Create a bug such that we have many passing tests also. 
 
- 
+Execute all the tests and create a spectrum of passing tests, failing tests, and statements of UrlValidator.java (lines) executed by each test. 
 
-I discussed this assignment during the class on 09/15 and 09/17. I updated the deadline. 
+Use the spectrum to calculate the suspiciousness of each program statement (or line) being faulty using the Tarantula technique. Implement the Tarantula technique using the programming language of your choice. (Java preferred)
 
-Please don't start working on the assignment until I discuss it in class. 
+Submit the top 5 faulty statements (or lines) with their suspiciousness number. 
 
-Based on observations from the previous semester, I am planning to change the assignment. 
-
-Please wait for further instructions. 
-
-In future assignments, we will do fault localization at the method level. To detect if our test covers a particular method, we will inject a statement at the beginning of our method that will print a UUID/GUID when that method is covered by a test. 
-
-In this practice assignment, you will add those statements to each method in your class under consideration. 
-
-Then you will run each test individually and collect the information and build a spectrum. 
+Is the faulty line/statement in these top 5 statements? 
 
  
 
-You can follow the steps like these to build the txt files with individual test names and the methods associated with it. 
+To Submit:
 
-I am providing instructions for UrlValidator.java and UrlValidatorTest.java. You can follow the same instructions for C# code. 
+UrlValidator.java file that contains the bug. 
 
-Inject a bug in UrlValidator.java. You can change a condition, change a boolean variable from true to false or from false to true to remove a statement such that program will still continue to compile. You should create the bug such that one or more unit tests in UrlValidatorTest.Java should fail. 
+UrlTest.java file. (or UrlValidatorTest.java file)
 
- 
+Execution of tests to show that at least one of the tests is failing. (an image should be sufficient). 
 
-Now inject a line as first line in each method of UrlValidator.Java. 
-
-So if the method is m1(), the first statement will be something like this:
-
-m1(){
-
-    // The first statement will append a GUID to a file located on your machine. 
-
-// Note: the method name below is not accurate, please find out correct method to do the same. 
-
-    System.IO.File.AppendOnNewLine('C:/Temp'/temp.txt, '12345-12345-12345-12345') // append a GUID into a file, GUID will help us to find out the method. 
-
-   // rest of the statements of the method 
-
-} 
-
-Do this for all the methods. 
-
-Run test T1, it will add a list of GUID like 
-
-12345-12345-12345
-
-23456-23456-23456
-
-98765-98765-98765
-
-Change the file name to T1.Txt and add a line at the end PASS or FAIL based on the test passed or not. 
+Source code of the implementation of the Tarantula technique. ( a zip with all necessary files)
 
  
 
-So when you finish running all the tests, you will have files like T1.txt, T2.txt, T3.txt ..........
+ 
 
-We will use these files in next assignment to calculate suspiciousness of each method to see if the algorithm detect the method that has fault. 
+ 
+
+ 
+
+ 
+
+Choose a submission type
+
 
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==

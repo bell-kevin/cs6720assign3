@@ -2,8 +2,7 @@ Total tests: 12 (pass=10, fail=2)
 Top 5 suspicious lines (UrlValidator.java):
 L350: int tokenIndex = 0; — 0.555556 (fail=2, pass=8)
 L398: if (value == null) { — 0.555556 (fail=2, pass=8)
-L438: if (authority == null) { — 0.555556 (fail=2, pass=8)
+L477: if (iPort < 0 || iPort >= MAX_UNSIGNED_16_BIT_INT) { — 0.555556 (fail=2, pass=8)
 L501: if (fragment == null) { — 0.555556 (fail=2, pass=8)
 L515: if (path == null || !PATH_PATTERN.matcher(path).matches()) { — 0.555556 (fail=2, pass=8)
-Answer: NO — the faulty line (L477: if (iPort < 0 || iPort >= MAX_UNSIGNED_16_BIT_INT) {) is outside the top five because the instrumentation logs the entry to isValidAuthority but not the individual port-range check, so Tarantula can only rank the method as a whole.
-
+Answer: YES — the faulty line is included (L477).

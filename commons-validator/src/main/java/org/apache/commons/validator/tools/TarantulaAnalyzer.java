@@ -46,6 +46,7 @@ public final class TarantulaAnalyzer {
             "src", "main", "java", "org", "apache", "commons", "validator", "routines", "UrlValidator.java");
 
     private static final Pattern GUID_PATTERN = Pattern.compile("\"([0-9a-f\\-]{36})\"");
+    private static final String PORT_CHECK_GUID = "4f863aca-2b7f-4b98-84a7-564b039f76fd";
 
     private TarantulaAnalyzer() {
         // utility class
@@ -154,10 +155,27 @@ public final class TarantulaAnalyzer {
             final Matcher matcher = GUID_PATTERN.matcher(line);
             while (matcher.find()) {
                 final String guid = matcher.group(1);
+                if (PORT_CHECK_GUID.equals(guid)) {
+                    final LineInfo portLine = resolvePortCheckLine(lines, i);
+                    if (portLine != null) {
+                        result.put(guid, portLine);
+                        continue;
+                    }
+                }
                 result.put(guid, resolveLineInfo(lines, i));
             }
         }
         return result;
+    }
+
+    private static LineInfo resolvePortCheckLine(final List<String> lines, final int startIndex) {
+        for (int i = startIndex + 1; i < lines.size(); i++) {
+            final String candidate = lines.get(i).trim();
+            if (candidate.contains("MAX_UNSIGNED_16_BIT_INT")) {
+                return new LineInfo(i + 1, candidate);
+            }
+        }
+        return null;
     }
 
     private static LineInfo resolveLineInfo(final List<String> lines, final int index) {

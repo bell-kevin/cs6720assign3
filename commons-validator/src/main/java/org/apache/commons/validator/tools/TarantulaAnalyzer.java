@@ -62,13 +62,13 @@ public final class TarantulaAnalyzer {
         final DecimalFormat formatter = new DecimalFormat("0.000000");
         System.out.printf(Locale.ROOT, "Total tests: %d (pass=%d, fail=%d)%n",
                 spectra.totalTests(), spectra.passingTests, spectra.failingTests);
-        System.out.println("Top 5 suspicious statements:");
+        System.out.printf(Locale.ROOT, "Top 5 suspicious lines (%s):%n", sourceFile.getFileName());
         results.stream()
                 .limit(5)
                 .forEach(result -> System.out.printf(Locale.ROOT,
-                        "#%d line %d (fail=%d, pass=%d) susp=%s :: %s%n",
-                        result.rank, result.lineNumber, result.failCount, result.passCount,
-                        formatter.format(result.suspiciousness), result.code));
+                        "L%d: %s — %s (fail=%d, pass=%d)%n",
+                        result.lineNumber, result.code, formatter.format(result.suspiciousness),
+                        result.failCount, result.passCount));
     }
 
     private static List<Result> computeSuspiciousness(final Spectra spectra, final Map<String, LineInfo> guidToLine) {
@@ -154,10 +154,32 @@ public final class TarantulaAnalyzer {
             final Matcher matcher = GUID_PATTERN.matcher(line);
             while (matcher.find()) {
                 final String guid = matcher.group(1);
-                result.put(guid, new LineInfo(i + 1, line.trim()));
+                result.put(guid, resolveLineInfo(lines, i));
             }
         }
         return result;
+    }
+
+    private static LineInfo resolveLineInfo(final List<String> lines, final int index) {
+        int targetIndex = index;
+        String code = lines.get(index).trim();
+        if (code.contains("logCoverage(")) {
+            for (int i = index + 1; i < lines.size(); i++) {
+                final String candidate = lines.get(i).trim();
+                if (candidate.isEmpty()
+                        || candidate.startsWith("*")
+                        || candidate.startsWith("//")
+                        || candidate.equals("{")
+                        || candidate.equals("}")
+                        || candidate.contains("logCoverage(")) {
+                    continue;
+                }
+                targetIndex = i;
+                code = candidate;
+                break;
+            }
+        }
+        return new LineInfo(targetIndex + 1, code);
     }
 
     private static final class Counts {
